@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 64" role="img" aria-label="RoboCircuit 2026">
+  <defs>
+    <linearGradient id="mark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#00E5FF"/>
+      <stop offset="1" stop-color="#FF2E88"/>
+    </linearGradient>
+  </defs>
+  <path d="M32 5 55 18v27L32 58 9 45V18Z" fill="none" stroke="url(#mark)" stroke-width="2.6"/>
+  <path d="M21 39V25h10a6.5 6.5 0 0 1 0 13h-5" fill="none" stroke="#EAF6FF" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m30 33 9 10" fill="none" stroke="#00E5FF" stroke-width="3.4" stroke-linecap="round"/>
+  <circle cx="32" cy="18" r="2.2" fill="#FFD60A"/>
+  <text x="70" y="31" font-family="Chakra Petch, Inter, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="1.6" fill="#EAF6FF">ROBOCIRCUIT</text>
+  <text x="70" y="48" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="4.2" fill="#00E5FF">NATIONAL CHALLENGE · 2026</text>
+</svg>

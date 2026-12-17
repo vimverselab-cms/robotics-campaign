@@ -1,0 +1,27 @@
+{
+  "title": "Category rules & prizes — RoboCircuit 2026",
+  "description": "Rules, judging weights, arena specifications, fees and prizes for a RoboCircuit 2026 category. Register your school, college or university team online.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/7868890/pexels-photo-7868890.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Category rules & prizes — RoboCircuit 2026",
+    "description": "Read the rulebook, judging weights, arena specs and prize breakdown before you register a team.",
+    "type": "article"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Category rules & prizes — RoboCircuit 2026",
+    "description": "Rules, judging weights, arena specs and prizes for every RoboCircuit arena."
+  },
+  "schema": null,
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#F3F7FB\" media=\"(prefers-color-scheme: light)\">",
+    "<meta name=\"theme-color\" content=\"#05070D\" media=\"(prefers-color-scheme: dark)\">"
+  ]
+}

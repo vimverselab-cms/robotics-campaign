@@ -1,0 +1,514 @@
+---
+// Migrated from category.html. Texts, links and images live in content/data/category.json.
+import data from '../../content/data/category.json';
+import { createCms } from '../cms/attrs';
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const cms = createCms(data);
+---
+
+<BaseLayout
+  file="content/data/category.json"
+  theme={{
+    lang: "en",
+    htmlAttrs: {"dir":"ltr","class":"scroll-smooth"},
+    bodyAttrs: {"id":"top","class":"bg-bg font-sans text-ink antialiased has-sticky-bar"},
+    styles: ["https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap","/assets/css/style.css","/theme-bridge.css"],
+  }}
+>
+  <Fragment slot="head">
+    <script is:inline>
+(function () {
+  try {
+    var saved = localStorage.getItem('rb.theme.v1');
+    var dark = saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+    var root = document.documentElement;
+    root.classList.toggle('dark', dark);
+    root.style.colorScheme = dark ? 'dark' : 'light';
+  } catch (err) {
+    document.documentElement.classList.add('dark');
+  }
+})();
+</script>
+    <script is:inline src="https://cdn.tailwindcss.com"></script>
+    <script is:inline>
+  tailwind.config = {
+    darkMode: 'class',
+    theme: {
+      extend: {
+        colors: {
+          bg: 'rgb(var(--bg-rgb) / <alpha-value>)',
+          bg2: 'rgb(var(--bg-2-rgb) / <alpha-value>)',
+          surface: 'rgb(var(--surface-rgb) / <alpha-value>)',
+          surface2: 'rgb(var(--surface-2-rgb) / <alpha-value>)',
+          ink: 'rgb(var(--text-rgb) / <alpha-value>)',
+          muted: 'rgb(var(--muted-rgb) / <alpha-value>)',
+          line: 'rgb(var(--border-rgb) / <alpha-value>)',
+          primary: 'rgb(var(--primary-rgb) / <alpha-value>)',
+          accent: 'rgb(var(--accent-rgb) / <alpha-value>)',
+          signal: 'var(--signal)',
+          ok: 'rgb(var(--ok-rgb) / <alpha-value>)',
+          danger: 'rgb(var(--danger-rgb) / <alpha-value>)',
+          'footer-text': 'var(--footer-text)',
+          'footer-muted': 'var(--footer-muted)'
+        },
+        fontFamily: {
+          display: ['"Chakra Petch"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+          sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif']
+        },
+        borderRadius: { lg: '18px', xl: '26px', '2xl': '34px' },
+        boxShadow: { soft: 'var(--shadow-soft)', lift: 'var(--shadow-lift)', glow: 'var(--glow)' }
+      }
+    }
+  };
+</script>
+    <script is:inline src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js" defer=""></script>
+    <script is:inline defer="" src="/assets/js/config.js"></script>
+    <script is:inline defer="" src="/assets/js/event.js"></script>
+    <script is:inline defer="" src="/assets/js/app.js"></script>
+    <script is:inline defer="" src="/assets/js/category.js"></script>
+    <script is:inline type="application/ld+json" id="category-schema">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Category rules & prizes — RoboCircuit 2026",
+  "description": "Rules, judging weights, arena specifications, fees and prizes for a RoboCircuit 2026 category.",
+  "isPartOf": { "@type": "WebSite", "name": "RoboCircuit 2026" }
+}
+</script>
+  </Fragment>
+
+
+<a {...cms.field('link1', 'link', { class: "skip-link" })}><span data-cms-text>{cms.text('link1.text')}</span></a>
+
+
+<div class="top-bar">
+  <div class="container-x flex h-9 items-center justify-between gap-4">
+    <p class="flex min-w-0 items-center gap-2.5">
+      <span class="pulse-dot"></span>
+      <span class="truncate"><span {...cms.field('text1', 'text', { class: "font-semibold text-ink" })}>{cms.text('text1')}</span> <span {...cms.field('text2', 'text', { class: "hidden sm:inline" })}>{cms.text('text2')}</span></span>
+    </p>
+    <div class="flex items-center gap-4 whitespace-nowrap">
+      <a data-wa="Hi, I have a question about the robotics challenge" {...cms.field('link2', 'link', { class: "hidden items-center gap-1.5 transition hover:text-primary sm:flex" })}>
+        <i data-lucide="message-circle" class="h-3.5 w-3.5"></i> <span data-cms-text>{cms.text('link2.text')}</span> </a>
+      <a {...cms.field('link3', 'link', { class: "hidden items-center gap-1.5 transition hover:text-primary md:flex" })}>
+        <i data-lucide="phone" class="h-3.5 w-3.5"></i> <span data-cms-text>{cms.text('link3.text')}</span> </a>
+      <span {...cms.field('text3', 'text', { class: "mono text-[10px] uppercase tracking-[0.16em] text-muted" })}>{cms.text('text3')}</span>
+    </div>
+  </div>
+</div>
+
+
+<header class="site-header">
+  <div class="container-x flex h-[76px] items-center gap-3">
+    <a href="/" class="flex shrink-0 items-center" aria-label="RoboCircuit 2026 home">
+      <img {...cms.field('image1', 'image', { class: "logo-light h-9 w-auto sm:h-10" })} />
+      <img {...cms.field('image2', 'image', { class: "logo-dark h-9 w-auto sm:h-10" })} />
+    </a>
+
+    <nav class="ml-auto hidden items-center gap-0.5 xl:flex" aria-label="Primary">
+      <a aria-current="page" {...cms.field('link4', 'link', { class: "nav-link is-active" })}><span data-cms-text>{cms.text('link4.text')}</span></a>
+      <a {...cms.field('link5', 'link', { class: "nav-link" })}><span data-cms-text>{cms.text('link5.text')}</span></a>
+      <a {...cms.field('link6', 'link', { class: "nav-link" })}><span data-cms-text>{cms.text('link6.text')}</span></a>
+      <a {...cms.field('link7', 'link', { class: "nav-link" })}><span data-cms-text>{cms.text('link7.text')}</span></a>
+      <a {...cms.field('link8', 'link', { class: "nav-link" })}><span data-cms-text>{cms.text('link8.text')}</span></a>
+      <a {...cms.field('link9', 'link', { class: "nav-link" })}><span data-cms-text>{cms.text('link9.text')}</span></a>
+      <a {...cms.field('link10', 'link', { class: "nav-link" })}><span data-cms-text>{cms.text('link10.text')}</span></a>
+    </nav>
+
+    <div class="ml-auto flex items-center gap-2 xl:ml-3">
+      <button type="button" class="btn-icon theme-toggle relative shrink-0" data-theme-toggle="" aria-label="Switch to light theme" aria-pressed="false">
+        <i data-lucide="moon" class="icon-moon h-[18px] w-[18px]"></i>
+        <i data-lucide="sun" class="icon-sun h-[18px] w-[18px]"></i>
+      </button>
+      <a data-register-cta="" {...cms.field('link11', 'link', { class: "btn btn-primary btn-sm hidden sm:inline-flex" })}> <span data-cms-text>{cms.text('link11.text')}</span> <i data-lucide="arrow-up-right" class="h-4 w-4"></i>
+      </a>
+      <button type="button" id="menu-open" class="btn-icon relative xl:hidden" aria-label="Open menu" aria-controls="menu-drawer" aria-expanded="false">
+        <i data-lucide="menu" class="h-5 w-5"></i>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  
+  <section class="relative overflow-hidden border-b border-line">
+    <span class="grid-lines absolute inset-0 opacity-40" aria-hidden="true"></span>
+    <div class="container-x relative py-7 lg:py-10">
+      <nav class="mono flex flex-wrap items-center gap-2 text-[10px] uppercase tracking-[0.16em] text-muted" aria-label="Breadcrumb">
+        <a {...cms.field('link12', 'link', { class: "transition hover:text-primary" })}><span data-cms-text>{cms.text('link12.text')}</span></a>
+        <span class="text-line">/</span>
+        <a {...cms.field('link13', 'link', { class: "transition hover:text-primary" })}><span data-cms-text>{cms.text('link13.text')}</span></a>
+        <span class="text-line">/</span>
+        <span id="cat-crumb" {...cms.field('text4', 'text', { class: "text-ink" })}>{cms.text('text4')}</span>
+      </nav>
+
+      <div id="category-content" class="mt-6 hidden">
+        <div class="grid items-center gap-8 lg:grid-cols-[1.04fr_.96fr] lg:gap-12">
+          <div>
+            <div class="flex flex-wrap items-center gap-2.5">
+              <span class="category-icon !border-line !bg-surface !text-primary" id="cat-icon"></span>
+              <span id="cat-number" {...cms.field('text5', 'text', { class: "tag" })}>{cms.text('text5')}</span>
+              <span class="mono text-[10px] uppercase tracking-[0.16em] text-muted" id="cat-levels"></span>
+            </div>
+            <h1 id="cat-name" {...cms.field('text6', 'text', { class: "display mt-4 text-[clamp(2.4rem,5.4vw,4.6rem)] leading-[.95]" })}>{cms.text('text6')}</h1>
+            <p id="cat-tagline" class="mt-3 font-display text-[17px] font-medium text-primary"></p>
+            <p id="cat-desc" class="lede mt-4 max-w-[54ch]"></p>
+            <div class="mt-6 flex flex-wrap gap-3">
+              <a id="cat-register" data-register-cta="" {...cms.field('link14', 'link', { class: "btn btn-primary btn-lg" })}> <span data-cms-text>{cms.text('link14.text')}</span> <i data-lucide="arrow-right" class="h-4 w-4"></i>
+              </a>
+              <a id="cat-wa" data-wa="Hi, I have a question about a RoboCircuit category." {...cms.field('link15', 'link', { class: "btn btn-ghost btn-lg" })}> <span data-cms-text>{cms.text('link15.text')}</span> <i data-lucide="message-circle" class="h-4 w-4"></i>
+              </a>
+            </div>
+            <p class="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1 text-[11px] text-muted">
+              <span class="inline-flex items-center gap-1.5"><i data-lucide="shield-check" class="h-3.5 w-3.5 text-primary"></i> <span {...cms.field('text7', 'text')}>{cms.text('text7')}</span></span>
+              <span class="h-3 w-px bg-line"></span>
+              <span class="inline-flex items-center gap-1.5"><i data-lucide="award" class="h-3.5 w-3.5 text-primary"></i> <span {...cms.field('text8', 'text')}>{cms.text('text8')}</span></span>
+              <span class="h-3 w-px bg-line"></span>
+              <span class="inline-flex items-center gap-1.5"><i data-lucide="users" class="h-3.5 w-3.5 text-primary"></i> <span {...cms.field('text9', 'text')}>{cms.text('text9')}</span></span>
+            </p>
+          </div>
+
+          <div class="hero-panel relative h-[320px] sm:h-[400px] lg:h-[460px]">
+            <img id="cat-hero-img" decoding="async" data-fallback="/assets/img/fallback-wide.svg" onerror="this.onerror=null;this.src='/assets/img/fallback-wide.svg'" {...cms.field('image3', 'image', { class: "absolute inset-0 h-full w-full object-cover opacity-85" })} />
+            <span class="absolute inset-0" style="background:linear-gradient(180deg,rgb(var(--stage-ink-rgb)/.58) 0%,rgb(var(--stage-ink-rgb)/.12) 38%,rgb(var(--stage-ink-rgb)/.46) 68%,rgb(var(--stage-ink-rgb)/.92) 100%)"></span>
+            <span class="scanline" aria-hidden="true"></span>
+            <span class="hud-frame" aria-hidden="true"></span>
+            <div class="absolute left-4 top-4 z-[4] flex items-center gap-2">
+              <span {...cms.field('text10', 'text', { class: "mono text-[9px] uppercase tracking-[0.2em] text-white/55" })}>{cms.text('text10')}</span>
+              <span class="h-px w-8 bg-white/25"></span>
+            </div>
+            <div class="absolute bottom-4 left-4 right-4 z-[4] flex items-end justify-between gap-4">
+              <div>
+                <p {...cms.field('text11', 'text', { class: "mono text-[9px] uppercase tracking-[0.22em] text-[#00E5FF]" })}>{cms.text('text11')}</p>
+                <p id="cat-image-caption" {...cms.field('text12', 'text', { class: "mt-1 font-display text-[19px] font-semibold text-white" })}>{cms.text('text12')}</p>
+              </div>
+              <span {...cms.field('text13', 'text', { class: "mono hidden rounded border border-white/20 bg-black/30 px-2 py-1 text-[9px] uppercase tracking-[0.14em] text-white/70 sm:block" })}>{cms.text('text13')}</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-8 grid grid-cols-2 gap-px overflow-hidden rounded-xl border border-line bg-line sm:grid-cols-4">
+          <div class="bg-surface px-4 py-3.5">
+            <p {...cms.field('text14', 'text', { class: "stat-label" })}>{cms.text('text14')}</p>
+            <p id="fact-team" class="mt-1 font-display text-[19px] font-semibold">--</p>
+          </div>
+          <div class="bg-surface px-4 py-3.5">
+            <p {...cms.field('text15', 'text', { class: "stat-label" })}>{cms.text('text15')}</p>
+            <p id="fact-levels" class="mt-1 font-display text-[19px] font-semibold">--</p>
+          </div>
+          <div class="bg-surface px-4 py-3.5">
+            <p {...cms.field('text16', 'text', { class: "stat-label" })}>{cms.text('text16')}</p>
+            <p id="fact-fee" class="mt-1 font-display text-[19px] font-semibold">--</p>
+          </div>
+          <div class="bg-surface px-4 py-3.5">
+            <p {...cms.field('text17', 'text', { class: "stat-label" })}>{cms.text('text17')}</p>
+            <p id="fact-prize" class="mt-1 font-display text-[19px] font-semibold text-primary">--</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section id="category-body" class="section-pad hidden" aria-labelledby="rules-heading">
+    <div class="container-x grid gap-10 lg:grid-cols-[1.12fr_.88fr] lg:gap-14">
+      <div>
+        <p {...cms.field('text18', 'text', { class: "eyebrow" })}>{cms.text('text18')}</p>
+        <h2 id="rules-heading" class="display section-title mt-3"><span {...cms.field('text19', 'text')}>{cms.text('text19')}</span><br /><span {...cms.field('text20', 'text')}>{cms.text('text20')}</span></h2>
+        <p {...cms.field('text21', 'text', { class: "lede mt-4 max-w-[58ch]" })}>{cms.text('text21')}</p>
+        <ol id="cat-rules" class="mt-7 divide-y divide-line border-y border-line"></ol>
+
+        <div class="mt-6 flex gap-3 rounded-xl border border-signal/30 bg-signal/[0.06] p-4">
+          <i data-lucide="triangle-alert" class="mt-0.5 h-4 w-4 shrink-0 text-signal"></i>
+          <p class="text-[12px] leading-relaxed text-muted"><b {...cms.field('text22', 'text', { class: "text-ink" })}>{cms.text('text22')}</b> <span {...cms.field('text23', 'text')}>{cms.text('text23')}</span></p>
+        </div>
+
+        <div class="mt-8 rounded-xl border border-line bg-surface/50 p-5">
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <p {...cms.field('text24', 'text', { class: "font-display text-[15px] font-semibold" })}>{cms.text('text24')}</p>
+              <p {...cms.field('text25', 'text', { class: "mt-1 text-[12px] text-muted" })}>{cms.text('text25')}</p>
+            </div>
+            <a {...cms.field('link16', 'link', { class: "btn btn-ghost btn-sm" })}><span data-cms-text>{cms.text('link16.text')}</span> <i data-lucide="arrow-right" class="h-4 w-4"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <aside class="space-y-4 lg:sticky lg:top-[100px] lg:h-fit">
+        <div class="panel relative overflow-hidden p-5 sm:p-6">
+          <span class="hud-frame" aria-hidden="true"></span>
+          <div class="relative z-[1]">
+            <div class="flex items-center justify-between gap-3">
+              <p {...cms.field('text26', 'text', { class: "eyebrow" })}>{cms.text('text26')}</p>
+              <span id="cat-team-tag" {...cms.field('text27', 'text', { class: "tag" })}>{cms.text('text27')}</span>
+            </div>
+            <div class="mt-3 flex items-end gap-1.5">
+              <p id="cat-fee" {...cms.field('text28', 'text', { class: "display text-[42px] leading-none" })}>{cms.text('text28')}</p>
+              <span {...cms.field('text29', 'text', { class: "mb-1 text-[11px] text-muted" })}>{cms.text('text29')}</span>
+            </div>
+            <p {...cms.field('text30', 'text', { class: "mt-1 text-[11.5px] text-muted" })}>{cms.text('text30')}</p>
+
+            <div class="mt-5 rounded-xl border border-line bg-surface2/60 p-3.5">
+              <p {...cms.field('text31', 'text', { class: "text-[10px] font-semibold uppercase tracking-[0.14em] text-muted" })}>{cms.text('text31')}</p>
+              <ul id="cat-prizes" class="mt-2 space-y-2 text-[12.5px]"></ul>
+            </div>
+
+            <a id="cat-register-aside" data-register-cta="" {...cms.field('link17', 'link', { class: "btn btn-primary mt-4 w-full" })}> <span data-cms-text>{cms.text('link17.text')}</span> <i data-lucide="arrow-right" class="h-4 w-4"></i>
+            </a>
+            <a id="cat-wa-aside" data-wa="Hi, I have a question about the RoboCircuit category rules." {...cms.field('link18', 'link', { class: "btn btn-ghost mt-2 w-full" })}> <span data-cms-text>{cms.text('link18.text')}</span> <i data-lucide="message-circle" class="h-4 w-4"></i>
+            </a>
+            <p {...cms.field('text32', 'text', { class: "mt-3 text-center text-[10.5px] leading-relaxed text-muted" })}>{cms.text('text32')}</p>
+          </div>
+        </div>
+
+        <div id="cat-closed-box" class="hidden rounded-xl border border-accent/30 bg-accent/[0.07] p-4">
+          <p class="flex items-center gap-2 text-[12px] font-semibold"><i data-lucide="lock" class="h-4 w-4 text-accent"></i> <span {...cms.field('text33', 'text')}>{cms.text('text33')}</span></p>
+          <p {...cms.field('text34', 'text', { class: "mt-1 text-[11.5px] leading-relaxed text-muted" })}>{cms.text('text34')}</p>
+          <a data-wa="Hi, I want to join the waitlist for a RoboCircuit arena." {...cms.field('link19', 'link', { class: "btn btn-outline btn-sm mt-3 w-full" })}><span data-cms-text>{cms.text('link19.text')}</span> <i data-lucide="arrow-right" class="h-4 w-4"></i></a>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-line bg-surface/50 px-4 py-3 text-[11px]">
+          <span {...cms.field('text35', 'text', { class: "text-muted" })}>{cms.text('text35')}</span>
+          <a {...cms.field('link20', 'link', { class: "inline-flex items-center gap-1.5 font-semibold text-primary hover:text-accent" })}><span data-cms-text>{cms.text('link20.text')}</span> <i data-lucide="map-pin" class="h-3.5 w-3.5"></i></a>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  
+  <section id="scoring" class="section-pad hidden border-y border-line bg-bg2/40" aria-labelledby="scoring-heading">
+    <div class="container-x grid gap-10 lg:grid-cols-[1.05fr_.95fr] lg:gap-16">
+      <div>
+        <p {...cms.field('text36', 'text', { class: "eyebrow" })}>{cms.text('text36')}</p>
+        <h2 id="scoring-heading" class="display section-title mt-3"><span {...cms.field('text37', 'text')}>{cms.text('text37')}</span><br /><span {...cms.field('text38', 'text')}>{cms.text('text38')}</span></h2>
+        <p {...cms.field('text39', 'text', { class: "lede mt-4 max-w-[54ch]" })}>{cms.text('text39')}</p>
+        <div id="cat-judging" class="mt-7 space-y-5"></div>
+        <p {...cms.field('text40', 'text', { class: "mt-5 text-[11px] leading-relaxed text-muted" })}>{cms.text('text40')}</p>
+      </div>
+
+      <div>
+        <p {...cms.field('text41', 'text', { class: "eyebrow" })}>{cms.text('text41')}</p>
+        <h2 id="specs-heading" class="display section-title mt-3"><span {...cms.field('text42', 'text')}>{cms.text('text42')}</span><br /><span {...cms.field('text43', 'text')}>{cms.text('text43')}</span></h2>
+        <ul id="cat-specs" class="mt-6 grid gap-3 sm:grid-cols-2"></ul>
+        <div class="mt-5 rounded-xl border border-primary/30 bg-primary/[0.06] p-4">
+          <p {...cms.field('text44', 'text', { class: "text-[12px] font-semibold" })}>{cms.text('text44')}</p>
+          <p {...cms.field('text45', 'text', { class: "mt-1 text-[11.5px] leading-relaxed text-muted" })}>{cms.text('text45')}</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section id="cat-faq-section" class="section-pad" aria-labelledby="cat-faq-heading">
+    <div class="container-x grid gap-10 lg:grid-cols-[.8fr_1.2fr] lg:gap-16">
+      <div>
+        <p {...cms.field('text46', 'text', { class: "eyebrow" })}>{cms.text('text46')}</p>
+        <h2 id="cat-faq-heading" class="display section-title mt-3"><span {...cms.field('text47', 'text')}>{cms.text('text47')}</span><br /><span {...cms.field('text48', 'text')}>{cms.text('text48')}</span></h2>
+        <p {...cms.field('text49', 'text', { class: "lede mt-4" })}>{cms.text('text49')}</p>
+        <a id="cat-wa-faq" data-wa="Hi, I have a question about a RoboCircuit category." {...cms.field('link21', 'link', { class: "btn btn-wa mt-5" })}>
+          <i data-lucide="message-circle" class="h-4 w-4"></i> <span data-cms-text>{cms.text('link21.text')}</span> </a>
+      </div>
+      <div id="cat-faq"></div>
+    </div>
+  </section>
+
+  
+  <section id="cat-related" class="section-pad-sm border-t border-line bg-bg2/30" aria-labelledby="related-heading">
+    <div class="container-x">
+      <div class="flex flex-wrap items-end justify-between gap-4">
+        <div>
+          <p {...cms.field('text50', 'text', { class: "eyebrow" })}>{cms.text('text50')}</p>
+          <h2 id="related-heading" {...cms.field('text51', 'text', { class: "display mt-2 text-[clamp(1.8rem,3.4vw,2.7rem)]" })}>{cms.text('text51')}</h2>
+        </div>
+        <a {...cms.field('link22', 'link', { class: "btn btn-ghost btn-sm" })}><span data-cms-text>{cms.text('link22.text')}</span> <i data-lucide="arrow-right" class="h-4 w-4"></i></a>
+      </div>
+      <div id="related-grid" class="mt-6 grid gap-3 sm:grid-cols-3"></div>
+    </div>
+  </section>
+
+  
+  <section id="category-notfound" class="section-pad hidden" aria-labelledby="notfound-title">
+    <div class="container-x">
+      <div class="empty-state mx-auto max-w-2xl">
+        <span class="mx-auto grid h-14 w-14 place-items-center rounded-full border border-primary/30 bg-primary/10 text-primary"><i data-lucide="unplug" class="h-6 w-6"></i></span>
+        <h1 id="notfound-title" {...cms.field('text52', 'text', { class: "display mt-4 text-[clamp(2rem,4vw,2.8rem)]" })}>{cms.text('text52')}</h1>
+        <p {...cms.field('text53', 'text', { class: "mx-auto mt-2 max-w-[48ch] text-[13px] leading-relaxed text-muted" })}>{cms.text('text53')}</p>
+        <div id="notfound-links" class="mx-auto mt-6 flex max-w-xl flex-wrap justify-center gap-2"></div>
+        <div class="mt-6 flex flex-wrap justify-center gap-2">
+          <a {...cms.field('link23', 'link', { class: "btn btn-primary" })}><span data-cms-text>{cms.text('link23.text')}</span> <i data-lucide="arrow-right" class="h-4 w-4"></i></a>
+          <a data-wa="Hi, I need help finding the right RoboCircuit category." {...cms.field('link24', 'link', { class: "btn btn-ghost" })}><span data-cms-text>{cms.text('link24.text')}</span> <i data-lucide="message-circle" class="h-4 w-4"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+
+<footer class="site-footer">
+  <div class="container-x relative py-14 sm:py-16">
+    <div class="grid gap-10 lg:grid-cols-[1.35fr_.72fr_.72fr_1.05fr]">
+      <div>
+        <a href="/#top" class="inline-flex" aria-label="RoboCircuit 2026 home">
+          <img {...cms.field('image4', 'image', { class: "h-10 w-auto" })} />
+        </a>
+        <p {...cms.field('text54', 'text', { class: "mt-4 max-w-[36ch] text-[12.5px] leading-relaxed text-footer-muted" })}>{cms.text('text54')}</p>
+        <div class="mt-5 flex flex-wrap gap-2">
+          <a href="https://facebook.com/robocircuitbd" target="_blank" rel="noopener" class="social-btn" aria-label="RoboCircuit on Facebook"><i data-lucide="facebook" class="h-4 w-4"></i></a>
+          <a href="https://instagram.com/robocircuitbd" target="_blank" rel="noopener" class="social-btn" aria-label="RoboCircuit on Instagram"><i data-lucide="instagram" class="h-4 w-4"></i></a>
+          <a href="https://youtube.com/@robocircuitbd" target="_blank" rel="noopener" class="social-btn" aria-label="RoboCircuit on YouTube"><i data-lucide="youtube" class="h-4 w-4"></i></a>
+          <a href="https://tiktok.com/@robocircuitbd" target="_blank" rel="noopener" class="social-btn" aria-label="RoboCircuit on TikTok"><i data-lucide="music-2" class="h-4 w-4"></i></a>
+          <a href="https://wa.me/8801817807594" data-wa="Hi, I have a question about the robotics challenge" class="social-btn" aria-label="RoboCircuit on WhatsApp"><i data-lucide="message-circle" class="h-4 w-4"></i></a>
+        </div>
+        <p class="mt-5 flex items-center gap-2 text-[11px] text-footer-muted"><i data-lucide="map-pin" class="h-3.5 w-3.5"></i> <span {...cms.field('text55', 'text')}>{cms.text('text55')}</span></p>
+      </div>
+
+      <nav aria-labelledby="footer-event">
+        <p id="footer-event" {...cms.field('text56', 'text', { class: "footer-heading" })}>{cms.text('text56')}</p>
+        <ul class="mt-4 space-y-2.5 text-[12.5px]">
+          <li><a {...cms.field('link25', 'link', { class: "footer-link" })}><span data-cms-text>{cms.text('link25.text')}</span></a></li>
+          <li><a {...cms.field('link26', 'link', { class: "footer-link" })}><span data-cms-text>{cms.text('link26.text')}</span></a></li>
+          <li><a {...cms.field('link27', 'link', { class: "footer-link" })}><span data-cms-text>{cms.text('link27.text')}</span></a></li>
+          <li><a {...cms.field('link28', 'link', { class: "footer-link" })}><span data-cms-text>{cms.text('link28.text')}</span></a></li>
+          <li><a {...cms.field('link29', 'link', { class: "footer-link" })}><span data-cms-text>{cms.text('link29.text')}</span></a></li>
+          <li><a {...cms.field('link30', 'link', { class: "footer-link" })}><span data-cms-text>{cms.text('link30.text')}</span></a></li>
+        </ul>
+      </nav>
+
+      <nav aria-labelledby="footer-participants">
+        <p id="footer-participants" {...cms.field('text57', 'text', { class: "footer-heading" })}>{cms.text('text57')}</p>
+        <ul class="mt-4 space-y-2.5 text-[12.5px]">
+          <li><a {...cms.field('link31', 'link', { class: "footer-link" })}><span data-cms-text>{cms.text('link31.text')}</span></a></li>
+          <li><a {...cms.field('link32', 'link', { class: "footer-link" })}><span data-cms-text>{cms.text('link32.text')}</span></a></li>
+          <li><a {...cms.field('link33', 'link', { class: "footer-link" })}><span data-cms-text>{cms.text('link33.text')}</span></a></li>
+          <li><a {...cms.field('link34', 'link', { class: "footer-link" })}><span data-cms-text>{cms.text('link34.text')}</span></a></li>
+          <li><a {...cms.field('link35', 'link', { class: "footer-link" })}><span data-cms-text>{cms.text('link35.text')}</span></a></li>
+          <li><a {...cms.field('link36', 'link', { class: "footer-link" })}><span data-cms-text>{cms.text('link36.text')}</span></a></li>
+        </ul>
+      </nav>
+
+      <div>
+        <p {...cms.field('text58', 'text', { class: "footer-heading" })}>{cms.text('text58')}</p>
+        <ul class="mt-4 space-y-3 text-[12.5px]">
+          <li>
+            <a href="https://wa.me/8801817807594" data-wa="Hi, I have a question about the robotics challenge" class="footer-link flex items-start gap-2.5">
+              <i data-lucide="message-circle" class="mt-0.5 h-4 w-4 shrink-0 text-[#25D366]"></i>
+              <span><b {...cms.field('text59', 'text', { class: "block text-footer-text" })}>{cms.text('text59')}</b><span {...cms.field('text60', 'text', { class: "text-[10.5px]" })}>{cms.text('text60')}</span></span>
+            </a>
+          </li>
+          <li><a {...cms.field('link37', 'link', { class: "footer-link flex items-center gap-2.5" })}><i data-lucide="phone" class="h-4 w-4 shrink-0"></i> <span data-cms-text>{cms.text('link37.text')}</span></a></li>
+          <li><a {...cms.field('link38', 'link', { class: "footer-link flex items-center gap-2.5" })}><i data-lucide="mail" class="h-4 w-4 shrink-0"></i> <span data-cms-text>{cms.text('link38.text')}</span></a></li>
+          <li class="flex items-start gap-2.5 text-footer-muted"><i data-lucide="map-pin" class="mt-0.5 h-4 w-4 shrink-0"></i><span><span {...cms.field('text61', 'text')}>{cms.text('text61')}</span><br /><span {...cms.field('text62', 'text')}>{cms.text('text62')}</span></span></li>
+          <li class="flex items-center gap-2.5 text-footer-muted"><i data-lucide="clock" class="h-4 w-4 shrink-0"></i> <span {...cms.field('text63', 'text')}>{cms.text('text63')}</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="mt-10 grid gap-6 rounded-2xl border border-white/10 bg-white/[0.025] p-5 lg:grid-cols-[1fr_auto] lg:items-center">
+      <div>
+        <p {...cms.field('text64', 'text', { class: "footer-heading" })}>{cms.text('text64')}</p>
+        <div class="mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+          <div class="flex items-center gap-2"><span {...cms.field('text65', 'text', { class: "mono text-[10px] text-[#00E5FF]" })}>{cms.text('text65')}</span><span {...cms.field('text66', 'text', { class: "text-[11.5px] text-footer-muted" })}>{cms.text('text66')}</span></div>
+          <div class="flex items-center gap-2"><span {...cms.field('text67', 'text', { class: "mono text-[10px] text-[#00E5FF]" })}>{cms.text('text67')}</span><span {...cms.field('text68', 'text', { class: "text-[11.5px] text-footer-muted" })}>{cms.text('text68')}</span></div>
+          <div class="flex items-center gap-2"><span {...cms.field('text69', 'text', { class: "mono text-[10px] text-[#00E5FF]" })}>{cms.text('text69')}</span><span {...cms.field('text70', 'text', { class: "text-[11.5px] text-footer-muted" })}>{cms.text('text70')}</span></div>
+          <div class="flex items-center gap-2"><span {...cms.field('text71', 'text', { class: "mono text-[10px] text-[#00E5FF]" })}>{cms.text('text71')}</span><span {...cms.field('text72', 'text', { class: "text-[11.5px] text-footer-muted" })}>{cms.text('text72')}</span></div>
+        </div>
+      </div>
+      <a data-wa="Hi, please add me to the RoboCircuit 2026 event updates list." {...cms.field('link39', 'link', { class: "btn btn-wa justify-center" })}>
+        <i data-lucide="message-circle" class="h-4 w-4"></i> <span data-cms-text>{cms.text('link39.text')}</span> </a>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="container-x flex flex-col gap-4 py-5 sm:flex-row sm:items-center sm:justify-between">
+      <p class="text-[11px] text-footer-muted">© <span data-year="" {...cms.field('text73', 'text')}>{cms.text('text73')}</span> <span {...cms.field('text74', 'text')}>{cms.text('text74')}</span></p>
+      <div class="flex flex-wrap items-center gap-x-4 gap-y-2 text-[11px]">
+        <a {...cms.field('link40', 'link', { class: "footer-link" })}><span data-cms-text>{cms.text('link40.text')}</span></a>
+        <a {...cms.field('link41', 'link', { class: "footer-link" })}><span data-cms-text>{cms.text('link41.text')}</span></a>
+        <a {...cms.field('link42', 'link', { class: "footer-link" })}><span data-cms-text>{cms.text('link42.text')}</span></a>
+        <a {...cms.field('link43', 'link', { class: "footer-link" })}><span data-cms-text>{cms.text('link43.text')}</span></a>
+        <span class="hidden h-3 w-px bg-white/15 sm:block"></span>
+        <span {...cms.field('text75', 'text', { class: "pay-chip" })}>{cms.text('text75')}</span>
+        <span {...cms.field('text76', 'text', { class: "pay-chip" })}>{cms.text('text76')}</span>
+        <span {...cms.field('text77', 'text', { class: "pay-chip" })}>{cms.text('text77')}</span>
+        <span {...cms.field('text78', 'text', { class: "pay-chip" })}>{cms.text('text78')}</span>
+        <a {...cms.field('link44', 'link', { class: "footer-link ml-1 inline-flex items-center gap-1.5" })}><span data-cms-text>{cms.text('link44.text')}</span> <i data-lucide="arrow-up" class="h-3.5 w-3.5"></i></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+<div class="sticky-cta-bar md:hidden">
+  <div class="flex items-center gap-3">
+    <div class="min-w-0">
+      <p {...cms.field('text79', 'text', { class: "mono text-[9px] uppercase tracking-[0.14em] text-muted" })}>{cms.text('text79')}</p>
+      <p id="cat-bar-fee" {...cms.field('text80', 'text', { class: "font-display text-[18px] font-bold leading-tight" })}>{cms.text('text80')}</p>
+    </div>
+    <div class="min-w-0 flex-1 truncate">
+      <p id="cat-bar-name" {...cms.field('text81', 'text', { class: "text-[11px] font-semibold leading-tight truncate" })}>{cms.text('text81')}</p>
+      <p {...cms.field('text82', 'text', { class: "text-[9.5px] text-muted" })}>{cms.text('text82')}</p>
+    </div>
+    <a id="cat-bar-register" data-register-cta="" {...cms.field('link45', 'link', { class: "btn btn-primary btn-sm shrink-0" })}> <span data-cms-text>{cms.text('link45.text')}</span> <i data-lucide="arrow-right" class="h-4 w-4"></i>
+    </a>
+  </div>
+</div>
+
+
+<div id="scrim" class="scrim" aria-hidden="true"></div>
+<aside id="menu-drawer" class="drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" aria-hidden="true">
+  <div class="flex items-center justify-between border-b border-line px-5 py-4">
+    <a href="/" class="flex items-center" aria-label="RoboCircuit 2026 home">
+      <img {...cms.field('image5', 'image', { class: "logo-light h-8 w-auto" })} />
+      <img {...cms.field('image6', 'image', { class: "logo-dark h-8 w-auto" })} />
+    </a>
+    <button type="button" id="menu-close" class="btn-icon" aria-label="Close menu"><i data-lucide="x" class="h-5 w-5"></i></button>
+  </div>
+
+  <div class="drawer-stagger flex-1 px-5 py-5">
+    <p id="drawer-title" {...cms.field('text83', 'text', { class: "font-display text-[10px] font-semibold uppercase tracking-[0.22em] text-muted" })}>{cms.text('text83')}</p>
+    <nav class="mt-3" aria-label="Mobile">
+      <a {...cms.field('link46', 'link', { class: "drawer-link" })}><span data-cms-text>{cms.text('link46.text')}</span> <i data-lucide="chevron-right"></i></a>
+      <a {...cms.field('link47', 'link', { class: "drawer-link" })}><span data-cms-text>{cms.text('link47.text')}</span> <i data-lucide="chevron-right"></i></a>
+      <a {...cms.field('link48', 'link', { class: "drawer-link" })}><span data-cms-text>{cms.text('link48.text')}</span> <i data-lucide="chevron-right"></i></a>
+      <a {...cms.field('link49', 'link', { class: "drawer-link" })}><span data-cms-text>{cms.text('link49.text')}</span> <i data-lucide="chevron-right"></i></a>
+      <a {...cms.field('link50', 'link', { class: "drawer-link" })}><span data-cms-text>{cms.text('link50.text')}</span> <i data-lucide="chevron-right"></i></a>
+      <a {...cms.field('link51', 'link', { class: "drawer-link" })}><span data-cms-text>{cms.text('link51.text')}</span> <i data-lucide="chevron-right"></i></a>
+      <a {...cms.field('link52', 'link', { class: "drawer-link" })}><span data-cms-text>{cms.text('link52.text')}</span> <i data-lucide="chevron-right"></i></a>
+    </nav>
+
+    <div class="mt-5 grid gap-2">
+      <button type="button" class="btn btn-ghost justify-between" data-theme-toggle="" aria-label="Switch to light theme" aria-pressed="false">
+        <span class="flex items-center gap-2"><i data-lucide="sun-moon" class="h-4 w-4"></i> <span {...cms.field('text84', 'text')}>{cms.text('text84')}</span></span>
+        <span {...cms.field('text85', 'text', { class: "mono text-[10px] uppercase tracking-[0.14em] text-muted" })}>{cms.text('text85')}</span>
+      </button>
+      <a data-register-cta="" {...cms.field('link53', 'link', { class: "btn btn-primary" })}><span data-cms-text>{cms.text('link53.text')}</span> <i data-lucide="arrow-right" class="h-4 w-4"></i></a>
+      <a data-wa="Hi, I have a question about the robotics challenge" {...cms.field('link54', 'link', { class: "btn btn-wa" })}><i data-lucide="message-circle" class="h-4 w-4"></i> <span data-cms-text>{cms.text('link54.text')}</span></a>
+    </div>
+
+    <div class="mt-6 rounded-xl border border-line bg-surface/60 p-4">
+      <p {...cms.field('text86', 'text', { class: "font-display text-[10px] font-semibold uppercase tracking-[0.18em] text-muted" })}>{cms.text('text86')}</p>
+      <p {...cms.field('text87', 'text', { class: "mt-1.5 text-[12.5px] font-semibold" })}>{cms.text('text87')}</p>
+      <p {...cms.field('text88', 'text', { class: "mt-1 text-[11px] leading-relaxed text-muted" })}>{cms.text('text88')}</p>
+    </div>
+  </div>
+
+  <div class="border-t border-line px-5 py-4">
+    <p {...cms.field('text89', 'text', { class: "text-[10.5px] leading-relaxed text-muted" })}>{cms.text('text89')}</p>
+  </div>
+</aside>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<a id="wa-bubble" class="wa-bubble" href="https://wa.me/8801817807594" target="_blank" rel="noopener" aria-label="Chat with RoboCircuit on WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.54 2 2.08 6.46 2.08 11.96c0 1.76.46 3.45 1.33 4.95L2 22l5.2-1.36a9.9 9.9 0 0 0 4.84 1.25c5.5 0 9.96-4.46 9.96-9.96S17.54 2 12.04 2Zm0 18.13c-1.5 0-2.97-.4-4.25-1.16l-.3-.18-3.09.81.83-3.01-.2-.31a8.14 8.14 0 0 1-1.25-4.32c0-4.5 3.66-8.16 8.16-8.16 4.5 0 8.16 3.66 8.16 8.16 0 4.5-3.66 8.17-8.16 8.17Zm4.47-6.11c-.24-.12-1.45-.71-1.67-.79-.22-.08-.39-.12-.55.12-.16.24-.63.79-.77.95-.14.16-.28.18-.52.06-.24-.12-1.03-.38-1.96-1.21-.72-.64-1.21-1.44-1.35-1.68-.14-.24-.02-.37.11-.49.11-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.55-1.33-.75-1.82-.2-.48-.4-.41-.55-.42-.14-.01-.3-.01-.46-.01-.16 0-.42.06-.64.3-.22.24-.84.82-.84 2 0 1.18.86 2.32.98 2.48.12.16 1.69 2.58 4.1 3.62.57.25 1.02.4 1.37.51.58.18 1.1.16 1.51.1.46-.07 1.45-.59 1.65-1.17.2-.57.2-1.06.14-1.17-.06-.11-.22-.17-.46-.29Z"></path></svg>
+  <span {...cms.field('text90', 'text', { class: "wa-tooltip" })}>{cms.text('text90')}</span>
+</a>
+
+<button type="button" id="back-top" class="back-top" aria-label="Back to top"><i data-lucide="arrow-up" class="h-4 w-4"></i></button>
+
+
+
+
+</BaseLayout>

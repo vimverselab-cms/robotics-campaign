@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "name": "RoboCircuit 2026",
+  "siteUrl": "",
+  "contentDir": "content",
+  "blocksDir": "src/blocks"
+}

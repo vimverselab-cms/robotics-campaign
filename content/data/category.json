@@ -1,0 +1,518 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Registration open",
+  "text2": "· closes 05 Dec 2026 · 348 teams in",
+  "link2": {
+    "text": "WhatsApp the organisers",
+    "href": "https://wa.me/8801817807594",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "+880 1817 807594",
+    "href": "tel:+8801817807594",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text3": "Dhaka · GMT+6",
+  "image1": {
+    "src": "/assets/img/logo-light.svg",
+    "alt": "RoboCircuit 2026",
+    "title": null,
+    "width": 212,
+    "height": 40,
+    "loading": "eager"
+  },
+  "image2": {
+    "src": "/assets/img/logo-dark.svg",
+    "alt": "RoboCircuit 2026",
+    "title": null,
+    "width": 212,
+    "height": 40,
+    "loading": "eager"
+  },
+  "link4": {
+    "text": "Categories",
+    "href": "/#categories",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "Timeline",
+    "href": "/#timeline",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "Prizes",
+    "href": "/#prizes",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link7": {
+    "text": "Judges",
+    "href": "/#judges",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link8": {
+    "text": "Sponsors",
+    "href": "/#sponsors",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link9": {
+    "text": "Winners",
+    "href": "/#winners",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link10": {
+    "text": "FAQ",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link11": {
+    "text": "Register team",
+    "href": "/register",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link12": {
+    "text": "Home",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link13": {
+    "text": "Categories",
+    "href": "/#categories",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text4": "Arena",
+  "text5": "Arena 01",
+  "text6": "Category",
+  "link14": {
+    "text": "Register for this category",
+    "href": "/register",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link15": {
+    "text": "Ask a question",
+    "href": "https://wa.me/8801817807594",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text7": "Safety checked",
+  "text8": "Medal + certificate",
+  "text9": "Mentor supported",
+  "image3": {
+    "src": "/assets/img/fallback-wide.svg",
+    "alt": "",
+    "title": null,
+    "width": 1200,
+    "height": 800,
+    "loading": "eager"
+  },
+  "text10": "Arena spec",
+  "text11": "Live floor / 2027",
+  "text12": "RoboCircuit",
+  "text13": "RC-26",
+  "text14": "Team size",
+  "text15": "Levels",
+  "text16": "Entry fee",
+  "text17": "Top prize",
+  "text18": "The rulebook",
+  "text19": "What the marshals",
+  "text20": "will check.",
+  "text21": "These are the arena rules that decide whether a run counts. Read them before you build — not on the morning of the finals.",
+  "text22": "Safety check is non-negotiable.",
+  "text23": "Exposed mains wiring, damaged batteries or a robot over the size limit will be sent back to the pit. Fix it before your heat, not during it.",
+  "text24": "Still building?",
+  "text25": "The bootcamp is free for registered teams. Bring your current prototype.",
+  "link16": {
+    "text": "Workshop schedule",
+    "href": "/#judges",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text26": "Registration",
+  "text27": "2–4 members",
+  "text28": "৳0",
+  "text29": "/ team",
+  "text30": "One payment covers the arena slot, bootcamp, team pack and finals lunch.",
+  "text31": "Category prize pool",
+  "link17": {
+    "text": "Register this team",
+    "href": "/register",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link18": {
+    "text": "Ask on WhatsApp",
+    "href": "https://wa.me/8801817807594",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text32": "Nothing is charged on this site. You pay manually, enter the TrxID, and we verify on WhatsApp.",
+  "text33": "Registration is closed",
+  "text34": "The 2026 line-up is locked. Message us to join the waitlist for this arena.",
+  "link19": {
+    "text": "Join the waitlist",
+    "href": "https://wa.me/8801817807594",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text35": "Finals · 16 Jan 2027",
+  "link20": {
+    "text": "BICC, Dhaka",
+    "href": "/#venue",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text36": "How we score",
+  "text37": "Weights,",
+  "text38": "not vibes.",
+  "text39": "Every run is scored against the same rubric. Judges publish the weighting before the finals, so you know where the points live.",
+  "text40": "Scores are recorded by two judges and checked by the chief judge. A appeal must be raised within 30 minutes of your run.",
+  "text41": "Arena & tech",
+  "text42": "What you are",
+  "text43": "building for.",
+  "text44": "Bring spares.",
+  "text45": "Sensors fail, wheels crack and batteries sag. The teams that finish usually brought a second version of the part that breaks.",
+  "text46": "Questions",
+  "text47": "Before you",
+  "text48": "commit.",
+  "text49": "Short answers for this arena. For anything else, message the organisers — we would rather answer early than disqualify late.",
+  "link21": {
+    "text": "Ask on WhatsApp",
+    "href": "https://wa.me/8801817807594",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text50": "Keep exploring",
+  "text51": "Other arenas.",
+  "link22": {
+    "text": "All six arenas",
+    "href": "/#categories",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text52": "This arena is not on the circuit.",
+  "text53": "The link may be old, or the category may have been renamed. Pick an arena below or message us and we will point you to the right rulebook.",
+  "link23": {
+    "text": "Browse all arenas",
+    "href": "/#categories",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link24": {
+    "text": "Ask the organisers",
+    "href": "https://wa.me/8801817807594",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "image4": {
+    "src": "/assets/img/logo-dark.svg",
+    "alt": "RoboCircuit 2026",
+    "title": null,
+    "width": 212,
+    "height": 40,
+    "loading": "eager"
+  },
+  "text54": "A national robotics challenge for school, college and university teams. Built in Dhaka, run by engineers and teachers who still compete.",
+  "text55": "Dhaka · Bangladesh",
+  "text56": "The event",
+  "link25": {
+    "text": "Categories",
+    "href": "/#categories",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link26": {
+    "text": "Timeline",
+    "href": "/#timeline",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link27": {
+    "text": "Prizes",
+    "href": "/#prizes",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link28": {
+    "text": "Judges & mentors",
+    "href": "/#judges",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link29": {
+    "text": "Sponsors",
+    "href": "/#sponsors",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link30": {
+    "text": "Past winners",
+    "href": "/#winners",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text57": "Participants",
+  "link31": {
+    "text": "Register a team",
+    "href": "/register",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link32": {
+    "text": "Rules summary",
+    "href": "/#rules",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link33": {
+    "text": "Code of conduct",
+    "href": "policy.html#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link34": {
+    "text": "Workshop schedule",
+    "href": "/#judges",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link35": {
+    "text": "FAQ",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link36": {
+    "text": "Refund policy",
+    "href": "policy.html#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text58": "Contact",
+  "text59": "+880 1817 807594",
+  "text60": "WhatsApp · replies 10:00–19:00",
+  "link37": {
+    "text": "+880 1817 807594",
+    "href": "tel:+8801817807594",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link38": {
+    "text": "hello@robocircuit.bd",
+    "href": "mailto:hello@robocircuit.bd",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text61": "BICC, Agargaon",
+  "text62": "Dhaka 1207, Bangladesh",
+  "text63": "Sat–Thu · 10:00–19:00",
+  "text64": "How it works",
+  "text65": "01",
+  "text66": "Submit the team form",
+  "text67": "02",
+  "text68": "Pay & enter TrxID",
+  "text69": "03",
+  "text70": "We verify on WhatsApp",
+  "text71": "04",
+  "text72": "Print your slip",
+  "link39": {
+    "text": "Get event updates",
+    "href": "https://wa.me/8801817807594",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text73": "2026",
+  "text74": "RoboCircuit Foundation. All rights reserved.",
+  "link40": {
+    "text": "Privacy",
+    "href": "policy.html#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link41": {
+    "text": "Terms",
+    "href": "policy.html#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link42": {
+    "text": "Refund",
+    "href": "policy.html#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link43": {
+    "text": "Booking",
+    "href": "policy.html#delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text75": "bKash",
+  "text76": "Nagad",
+  "text77": "Rocket",
+  "text78": "Bank",
+  "link44": {
+    "text": "Back to top",
+    "href": "#top",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text79": "Entry fee",
+  "text80": "৳0",
+  "text81": "Category",
+  "text82": "Finals · 16 Jan 2027",
+  "link45": {
+    "text": "Register",
+    "href": "/register",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "image5": {
+    "src": "/assets/img/logo-light.svg",
+    "alt": "RoboCircuit 2026",
+    "title": null,
+    "width": 190,
+    "height": 36,
+    "loading": "eager"
+  },
+  "image6": {
+    "src": "/assets/img/logo-dark.svg",
+    "alt": "RoboCircuit 2026",
+    "title": null,
+    "width": 190,
+    "height": 36,
+    "loading": "eager"
+  },
+  "text83": "Navigate",
+  "link46": {
+    "text": "Categories",
+    "href": "/#categories",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link47": {
+    "text": "Timeline",
+    "href": "/#timeline",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link48": {
+    "text": "Prizes",
+    "href": "/#prizes",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link49": {
+    "text": "Judges & mentors",
+    "href": "/#judges",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link50": {
+    "text": "Sponsors",
+    "href": "/#sponsors",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link51": {
+    "text": "Winners",
+    "href": "/#winners",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link52": {
+    "text": "FAQ",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text84": "Theme",
+  "text85": "Light / Dark",
+  "link53": {
+    "text": "Register team",
+    "href": "/register",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link54": {
+    "text": "WhatsApp us",
+    "href": "https://wa.me/8801817807594",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text86": "Finals",
+  "text87": "16 January 2027 · BICC, Dhaka",
+  "text88": "Registration closes 05 December 2026 at 23:59.",
+  "text89": "A RoboCircuit Foundation event. Registrations are confirmed manually on WhatsApp.",
+  "text90": "Questions about this category? We reply on WhatsApp."
+}

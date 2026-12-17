@@ -1,0 +1,18 @@
+{
+  "colors": {
+    "primary": "#00758a",
+    "primaryContrast": "#ffffff",
+    "background": "#f3f7fb",
+    "surface": "#ffffff",
+    "surfaceAlt": "#f8fbfe",
+    "text": "#071021",
+    "muted": "#4e637a",
+    "border": "#cbd8e6"
+  },
+  "fonts": {
+    "heading": "'\"Chakra Petch\"', 'ui-sans-serif', system-ui, sans-serif",
+    "body": "'Inter', 'ui-sans-serif', system-ui, sans-serif"
+  },
+  "radius": "0.625rem",
+  "containerWidth": "72rem"
+}

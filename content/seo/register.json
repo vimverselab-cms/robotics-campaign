@@ -1,0 +1,51 @@
+{
+  "title": "Register a team — RoboCircuit 2026",
+  "description": "Register a school, college or university team for RoboCircuit 2026. Choose an arena, add your members, pay the entry fee and submit your transaction ID on WhatsApp.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/7869085/pexels-photo-7869085.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Register a team — RoboCircuit 2026",
+    "description": "Six steps. Eight minutes. Register your team, pay manually and confirm the TrxID on WhatsApp.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Register a team — RoboCircuit 2026",
+    "description": "School, college and university teams. Six arenas. Registration closes 05 December 2026."
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Register a team — RoboCircuit 2026",
+    "description": "Team registration for the RoboCircuit National Robotics Challenge 2026.",
+    "mainEntity": {
+      "@type": "Event",
+      "name": "RoboCircuit National Robotics Challenge 2026",
+      "startDate": "2027-01-16T09:00:00+06:00",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "location": {
+        "@type": "Place",
+        "name": "BICC, Dhaka",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Dhaka",
+          "addressCountry": "BD"
+        }
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "RoboCircuit Foundation"
+      }
+    }
+  },
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#F3F7FB\" media=\"(prefers-color-scheme: light)\">",
+    "<meta name=\"theme-color\" content=\"#05070D\" media=\"(prefers-color-scheme: dark)\">"
+  ]
+}

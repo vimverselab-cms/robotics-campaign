@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="RoboCircuit image placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#05070D"/>
+      <stop offset="1" stop-color="#0B1730"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00E5FF" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#00E5FF"/>
+      <stop offset="1" stop-color="#FF2E88" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0v48" fill="none" stroke="#1D3355" stroke-width=".7"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <rect width="1200" height="800" fill="url(#grid)" opacity=".65"/>
+  <circle cx="600" cy="380" r="210" fill="none" stroke="#1D3355" stroke-width="1.5"/>
+  <circle cx="600" cy="380" r="150" fill="none" stroke="#1D3355" stroke-width="1.5" stroke-dasharray="8 10"/>
+  <path d="M600 190 765 285v190L600 570 435 475V285Z" fill="#0B1730" stroke="url(#line)" stroke-width="2"/>
+  <path d="M556 438V336h44a30 30 0 0 1 0 60h-22" fill="none" stroke="#EAF6FF" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m604 380 44 58" fill="none" stroke="#00E5FF" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="600" cy="300" r="8" fill="#FFD60A"/>
+  <path d="M0 660h330l60-60h180M1200 700H940l-60-60H700" fill="none" stroke="#1D3355" stroke-width="2"/>
+  <text x="600" y="650" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" letter-spacing="7" fill="#8CA3BE">SIGNAL LOST / LOCAL FALLBACK</text>
+</svg>
